@@ -1,0 +1,385 @@
+@font-face {
+    font-family: sahel;
+    src: url(images/Sahel.woff);
+}
+
+body {
+    direction: rtl;
+}
+
+div.cover {
+    background-image: url(images/background.jpg);
+    background-size: cover;
+}
+
+nav.menu {
+    padding: 1% 10%;
+    width: 80%;
+}
+
+nav.menu img {
+    display: inline-block;
+}
+
+nav.menu ul {
+    float: left;
+    width: 500px;
+    text-align: center;
+    list-style: none;
+}
+
+nav.menu li {
+    float: right;
+    margin-right: 8%;
+}
+
+nav.menu a {
+    text-decoration: none;
+    font-family: sahel;
+    font-size: 1.25rem;
+    color: rgb(200, 200, 200);
+}
+
+nav.menu a:hover {
+    color: rgb(255, 255, 255);
+}
+
+nav.menu a.active {
+    color: rgb(255, 255, 255);
+}
+
+div.photoshopLearn {
+    width: 100%;
+}
+
+div.photoshopLearn div {
+    padding: 5% 0;
+    margin: 0 auto;
+    width: 60%;
+    text-align: center;
+}
+
+div.photoshopLearn h1 {
+    font-family: sahel;
+    font-size: 5rem;
+    color: white;
+}
+
+div.photoshopLearn p {
+    margin: 5%;
+    font-family: sahel;
+    font-size: 1.1rem;
+    color: white;
+}
+
+div.photoshopLearn button {
+    padding: 1% 3%;
+    margin: 1% 0 8% 0;
+    font-family: sahel;
+    font-size: 1.1rem;
+    cursor: pointer;
+    border: none;
+    color: white;
+    background-color: #fc0350;
+}
+
+div.photoshopLearn button:hover {
+    background-color: #fc0352c2;
+}
+
+div.trainingClass {
+    width: 100%;
+}
+
+div.trainingClass div {
+    padding: 8% 0;
+    margin: 0 auto;
+    width: 70%;
+    text-align: center;
+}
+
+div.trainingClass h1 {
+    font-family: sahel;
+    font-size: 2.5rem;
+}
+
+div.trainingClass p {
+    margin: 5%;
+    font-family: sahel;
+    font-size: 1.1rem;
+}
+
+div.trainingClass button {
+    padding: 1% 3%;
+    font-family: sahel;
+    font-size: 1.1rem;
+    cursor: pointer;
+    border: none;
+    color: white;
+    background-color: #fc0350;
+}
+
+div.trainingClass button:hover {
+    background-color: #fc0352c2;
+}
+
+div.onlineClass {
+    width: 100%;
+    background-color: rgb(100, 100, 100);
+}
+
+div.onlineClass div {
+    padding: 5% 0;
+    margin: 0 auto;
+    width: 90%;
+    text-align: center;
+}
+
+div.onlineClass h1 {
+    font-family: sahel;
+    font-size: 2.5rem;
+    color: white;
+}
+
+div.onlineClass p {
+    padding: 2% 0;
+    margin-right: 12.5%;
+    width: 75%;
+    font-family: sahel;
+    font-size: 1.1rem;
+    color: white;
+}
+
+div.benefit {
+    display: flex;
+}
+
+div.benefit h1{
+    font-size: 1.5rem;
+}
+
+div.benefit div{
+    padding: 0;
+    margin: 0 2%;
+    width: 600px;
+}
+
+div.getStartNow {
+    width: 100%;
+    background-color: #f5f5f5;
+}
+
+div.getStartNowDiv {
+    padding: 5% 0;
+    margin: 0 auto;
+    width: 90%;
+    text-align: center;
+}
+
+div.getStartNow h1 {
+    font-family: sahel;
+    font-size: 2.5rem;
+}
+
+div.getStartNow p {
+    width: 60%;
+    margin-right: 20%;
+    font-family: sahel;
+    font-size: 1.1rem;
+}
+
+div.levels {
+    display: flex;
+    justify-content: center;
+    padding: 1% 0;
+}
+
+div.levels div {
+    padding: 4% 0;
+    margin: 0 1%;
+    width: 30%;
+    background-color: white;
+}
+
+div.levels h1 {
+    font-family: sahel;
+    font-size: 1.25rem;
+}
+
+div.levels p {
+    font-family: sahel;
+    font-size: 1.1rem;
+}
+
+div.aboutAuthors {
+    width: 100%;
+    background-color: rgb(100, 100, 100);
+}
+
+div.aboutAuthors div {
+    padding: 5% 0;
+    margin: 0 auto;
+    width: 95%;
+    text-align: center;
+}
+
+div.aboutAuthors h1 {
+    font-family: sahel;
+    font-size: 2.5rem;
+    color: white;
+}
+
+div.aboutAuthors p {
+    font-family: sahel;
+    font-size: 1.1rem;
+    color: white;
+}
+
+div.aboutAuthors h3 {
+    padding: 2% 0;
+    font-family: sahel;
+    font-size: 1.75rem;
+    color: white;
+}
+
+div.paragraph div {
+    display: inline-block;
+    padding: 0;
+    margin: 0 2%;
+    width: 600px;
+}
+
+div.paragraph p {
+    font-family: sahel;
+    font-size: 1.1rem;
+    text-align: right;
+}
+
+div.studentComments {
+    width: 100%;
+    background-color: #f5f5f5;
+}
+
+div.studentComments div {
+    padding: 5% 0;
+    margin: 0 auto;
+    width: 90%;
+    text-align: center;
+}
+
+div.studentComments img {
+    width: 10%;
+}
+
+div.studentComments h1 {
+    font-family: sahel;
+    font-size: 2.5rem;
+}
+
+div.studentComments p {
+    padding: 2%;
+    font-family: sahel;
+    font-size: 1.1rem;
+}
+
+div.comments {
+    display: flex;
+}
+
+div.comments div {
+    padding: 2%;
+    margin: 0 1%;
+    background-color: white;
+}
+
+div.comments div p {
+    padding: 0;
+}
+
+div.comments img.students {
+    margin-top: 10%;
+    width: 20%;
+    border-radius: 50%;
+}
+
+div.buyCourse {
+    width: 100%;
+    background-color: rgb(100, 100, 100);
+}
+
+div.buyCourse div{
+    padding: 5% 0;
+    margin: 0 auto;
+    width: 75%;
+    text-align: center;
+}
+
+div.buyCourse h1 {
+    font-family: sahel;
+    font-size: 2.5rem;
+    color: white;
+
+}
+
+div.buyCourse p {
+    padding: 2%;
+    margin: 0 20% 5% 0;
+    width: 60%;
+    font-family: sahel;
+    font-size: 1.1rem;
+    color: white;
+
+}
+
+div.buyCourse table {
+    width: 100%;
+}
+
+div.buyCourse table, div.buyCourse td {
+    border-collapse: collapse;
+    border: 1px solid white;
+}
+
+div.buyCourse ul {
+    margin: 5% 0;
+    list-style: none;
+}
+
+div.buyCourse li {
+    margin: 4% 0;
+    font-family: sahel;
+    font-size: 1.25rem;
+    color: white;
+}
+
+div.buyCourse li img {
+    margin-bottom: -1%;
+}
+
+div.buyCourse button {
+    padding: 2% 8%;
+    margin: 5% 0;
+    font-family: sahel;
+    font-size: 1.25rem;
+    cursor: pointer;
+    border: none;
+    color: white;
+    background-color: #fc0350;
+}
+
+div.buyCourse button:hover {
+    background-color: #fc0352c2;
+}
+
+footer {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+footer p {
+    padding: 2% 0;
+    font-family: sahel;
+    font-size: 1.1rem;
+    margin: 0 10%;
+}
